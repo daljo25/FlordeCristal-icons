@@ -1,0 +1,9 @@
+{
+  "name": "flordecristal-icons",
+  "version": "1.0.0",
+  "description": "FlordeCristal icon font",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ]
+}
